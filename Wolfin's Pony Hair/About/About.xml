@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ModMetaData>
+  <name>More Pony Hair</name>
+  <author>Wolfin</author>
+  <url>na</url>
+  <description>
+    Some more Pony hairs for Ponies of the Rim
+  </description>
+  <packageId>wolfin.moreponyhair</packageId>
+  <supportedVersions>
+    <li>1.6</li>
+  </supportedVersions>
+</ModMetaData>

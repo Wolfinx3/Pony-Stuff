@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  <HairDef>
+    <defName>Hair_Sunset</defName>
+    <label>Sunset</label>
+	<styleGender>Any</styleGender>
+    <texPath>Things/Pawn/Humanlike/Hair/Hair_Sunset</texPath>
+	<category>Pony</category>
+    <styleTags>
+      <li>Pony</li>
+    </styleTags>
+  </HairDef>
+  
+    <HairDef>
+    <defName>Hair_Babs</defName>
+    <label>Babs</label>
+	<styleGender>Any</styleGender>
+    <texPath>Things/Pawn/Humanlike/Hair/Hair_Babs</texPath>
+	<category>Pony</category>
+    <styleTags>
+      <li>Pony</li>
+    </styleTags>
+  </HairDef>
+  
+   <HairDef>
+    <defName>Hair_Glimmer</defName>
+    <label>Glimmer</label>
+	<styleGender>Any</styleGender>
+    <texPath>Things/Pawn/Humanlike/Hair/Hair_Glimmer</texPath>
+	<category>Pony</category>
+    <styleTags>
+      <li>Pony</li>
+    </styleTags>
+  </HairDef>
+  
+   <HairDef>
+    <defName>Hair_Equality</defName>
+    <label>Equality</label>
+	<styleGender>Any</styleGender>
+    <texPath>Things/Pawn/Humanlike/Hair/Hair_Equality</texPath>
+	<category>Pony</category>
+    <styleTags>
+      <li>Pony</li>
+    </styleTags>
+  </HairDef>
+</Defs>
